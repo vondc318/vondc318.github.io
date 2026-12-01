@@ -164,7 +164,7 @@ dd { margin: 0; font-weight: bold; }
   align-items: center;
   background-color: ghostwhite;
   padding: 10px 40px;
-  font-family: "Helvetica", sans-serif;
+  font-family: "helvetica", sans-serif;
   position: relative;
   z-index: 10;
 }
