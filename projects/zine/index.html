@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>chris | five songs</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<nav>
+  <a class="home" href="idk">home</a>
+</nav>
+
+<main>
+
+  <section class="intro">
+    <div class="pin">
+      <img src="imgs/circle.png" alt="Pin graphic with the name Chris">
+    </div>
+    <div>
+      <h2>five songs</h2>
+      <p>These songs remind me of when I would drive through my hometown late at night, Going all over the city windows down stopping at all the local dive bars and spots.</p>
+    </div>
+  </section>
+
+  <hr>
+
+  <div class="row">
+
+  <section id="art">
+    <h2 class="label">[art]</h2>
+    <div class="square">
+      <img src="imgs/zine_cover.png" alt="i love music zine cover">
+    </div>
+  </section>
+
+  <section id="songs">
+    <h2 class="label">[songs]</h2>
+
+    <div class="grid">
+
+      <article class="box">
+        <div class="info">
+          <h3>Weekend Riot</h3>
+          <dl>
+            <dt>artist</dt><dd>Gidropony</dd>
+            <dt>year</dt><dd>2012</dd>
+          </dl>
+        </div>
+        <button class="play" type="button" aria-label="Play Weekend Riot"></button>
+        <audio src="media/weekend-riot.mp3" preload="none"></audio>
+      </article>
+
+      <article class="box">
+        <div class="info">
+          <h3>Values</h3>
+          <dl>
+            <dt>artist</dt><dd>Houseboy</dd>
+            <dt>year</dt><dd>1998</dd>
+          </dl>
+        </div>
+        <button class="play" type="button" aria-label="Play Values"></button>
+        <audio src="media/values.mp3" preload="none"></audio>
+      </article>
+
+      <article class="box">
+        <div class="info">
+          <h3>Yr Questions Unanswered</h3>
+          <dl>
+            <dt>artist</dt><dd>Boyracer</dd>
+            <dt>year</dt><dd>1997</dd>
+          </dl>
+        </div>
+        <button class="play" type="button" aria-label="Play Yr Questions Unanswered"></button>
+        <audio src="media/yr-questions-unanswered.mp3" preload="none"></audio>
+      </article>
+
+      <article class="box">
+        <div class="info">
+          <h3>Fading</h3>
+          <dl>
+            <dt>artist</dt><dd>The Title</dd>
+            <dt>year</dt><dd>2008</dd>
+          </dl>
+        </div>
+        <button class="play" type="button" aria-label="Play Fading"></button>
+        <audio src="media/fading.mp3" preload="none"></audio>
+      </article>
+
+      <article class="box">
+        <div class="info">
+          <h3>Huddle Formation</h3>
+          <dl>
+            <dt>artist</dt><dd>The Go! Team</dd>
+            <dt>year</dt><dd>2004</dd>
+          </dl>
+        </div>
+        <button class="play" type="button" aria-label="Play Huddle Formation"></button>
+        <audio src="media/huddle-formation.mp3" preload="none"></audio>
+      </article>
+
+    </div>
+  </section>
+
+  </div>
+
+</main>
+
+<script>
+  var buttons = document.querySelectorAll(".play");
+  buttons.forEach(function (btn) {
+    var audio = btn.nextElementSibling;
+    btn.addEventListener("click", function () {
+      if (audio.paused) {
+        document.querySelectorAll("audio").forEach(function (a) { a.pause(); });
+        audio.play();
+      } else {
+        audio.pause();
+      }
+    });
+    audio.addEventListener("play", function () { btn.classList.add("playing"); });
+    audio.addEventListener("pause", function () { btn.classList.remove("playing"); });
+    audio.addEventListener("ended", function () { btn.classList.remove("playing"); });
+  });
+</script>
+
+</body>
+</html>
