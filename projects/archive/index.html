@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+<header>
+  <a href="#home" class="title home"><h1>Archive</h1></a>
+  <nav>
+    <a href="#home" class="icon home" aria-label="Home">
+      <svg viewBox="0 0 100 140"><ellipse cx="50" cy="70" rx="45" ry="64" fill="none" stroke="#000" stroke-width="7"/><path d="M18 74 L50 40 L82 74" fill="none" stroke="#000" stroke-width="7"/><path d="M28 72 L50 50 L72 72 V102 H58 V82 H42 V102 H28Z"/></svg>
+    </a>
+    <button class="icon" id="searchBtn" aria-label="Search">
+      <svg viewBox="0 0 100 140"><ellipse cx="42" cy="55" rx="34" ry="42" fill="none" stroke="#000" stroke-width="10"/><line x1="64" y1="88" x2="90" y2="124" stroke="#000" stroke-width="14" stroke-linecap="round"/></svg>
+    </button>
+    <a href="#today" class="icon" aria-label="Add photos">
+      <svg viewBox="0 0 100 140"><ellipse cx="50" cy="70" rx="45" ry="64" fill="none" stroke="#000" stroke-width="7"/><line x1="50" y1="40" x2="50" y2="100" stroke="#000" stroke-width="9"/><line x1="20" y1="70" x2="80" y2="70" stroke="#000" stroke-width="9"/></svg>
+    </a>
+  </nav>
+</header>
+
+<form id="searchBar" hidden>
+  <input id="q" type="search" placeholder="Search by date or caption" aria-label="Search">
+</form>
+
+<main id="app"></main>
+<script src="main.js"></script>
+</body>
+</html>
