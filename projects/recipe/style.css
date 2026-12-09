@@ -28,6 +28,7 @@ h1 {
   font-size: clamp(48px, 11vw, 80px);
   line-height: 1;
   font-weight: bold;
+  color: red;
   text-align: center;
   margin: 40px 0 16px;
   transform: scaleX(0.65);
