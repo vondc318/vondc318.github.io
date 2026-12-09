@@ -1,65 +1,131 @@
+html {
+  background: white;
+}
 
-html{
-  background: #FBE3EA; 
 body {
   max-width: 600px;
   margin: 0 auto;
-  padding: 32px 20px;
-  font-family: "Nunito", sans-serif;
+  padding: 48px 20px;
+  font-family: helvetica, arial, sans-serif;
   font-size: 18px;
-  line-height: 1.7;
-  color: #24316B;       
-}
-h1,h2{
-  font-family: "Fredoka", sans-serif;
-  line-height: 1.2;
+  line-height: 1.5;
+  color: black;
 }
 
-h1{
-  font-size: 56px;
-  margin-bottom: 8px;
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: url("imgs/background_image.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  mix-blend-mode: multiply;
 }
 
-h2{
-  font-size: 34px;
-}
-
-section{
-  margin: 40px 0;
-}
-
-
- progress{
-  width: 100%;
-  height: 8px;
-  accent-color: #24316B;
-}
-
-.num{
-  width: 72px;
-  height: 72px;
-  line-height: 72px;
+h1 {
+  font-size: clamp(48px, 11vw, 80px);
+  line-height: 1;
+  font-weight: bold;
   text-align: center;
-  font-family: "Fredoka", sans-serif;
-  font-size: 34px;
-  color: #24316B;
-  background: #F5C24B;       /* yellow */
-  border-radius: 50%;
+  margin: 40px 0 16px;
+  transform: scaleX(0.65);
 }
-img{
+
+.tagline {
+  font-style: italic;
+  font-size: 16px;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+section {
+  background: white;
+  border: 3px solid black;
+  box-shadow: 6px 6px 0 black;
+  padding: 20px;
+  margin: 32px 0;
+}
+
+h2 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+progress {
+  display: block;
   width: 100%;
+  height: 16px;
+  margin-bottom: 12px;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 3px solid black;
+  background: white;
+  accent-color: black;
 }
 
-a{
+progress::-webkit-progress-bar {
+  background: white;
+}
+
+progress::-webkit-progress-value {
+  background: black;
+}
+
+progress::-moz-progress-bar {
+  background: black;
+}
+
+.count {
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.num {
+  width: 56px;
+  height: 56px;
+  line-height: 56px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  background: black;
+  margin: 0 0 12px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  border: 3px solid black;
+  background: white;
+  box-sizing: border-box;
+}
+
+.back {
   display: inline-block;
-  padding: 12px 24px;
-  color: #24316B;
-  background: #F5C24B;
-  font-weight: 700;
+  padding: 10px 16px;
+  color: black;
+  background: white;
+  border: 3px solid black;
+  box-shadow: 4px 4px 0 black;
   text-decoration: none;
+  font-size: 16px;
 }
 
-a:hover{
-  background: #24316B;
-  color: #FFFFFF;
+.back:hover {
+  background: black;
+  color: white;
 }

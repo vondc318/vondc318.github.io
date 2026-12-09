@@ -1,5 +1,5 @@
 body {
-  background-color: lavender;
+  background-color: white;
   font-family: 'helvetica', courier, monospace;
   color: black;
   margin: 0;
@@ -8,7 +8,7 @@ body {
 
 .wrapper {
   margin: 0 auto;
-  max-width: 600px;
+  max-width: 940px;
 }
 
 h1, h2 {
@@ -17,11 +17,12 @@ h1, h2 {
 }
 
 h1 {
-  font-size: clamp(40px, 9vw, 72px);
+  font-size: clamp(60px, 14vw, 160px);
   line-height: 1;
   font-family: helvetica, arial, sans-serif;
   font-weight: bold;
-  margin: 0 0 16px;
+  margin: 0 0 40px;
+  transform: scaleX(0.65);
 }
 
 h2 {
@@ -35,22 +36,52 @@ a {
   color: black;
 }
 
-.entry {
-  margin-bottom: 16px;
+.entries {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
 }
 
-.entry a {
-  display: block;
-  padding: 20px;
+.entry {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
   background: white;
   border: 3px solid black;
   box-shadow: 6px 6px 0 black;
-  text-decoration: none;
-  text-align: center;
-  font-size: 20px;
 }
 
-.entry a:hover {
+.entry iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 400%;
+  height: 400%;
+  border: 0;
+  transform: scale(0.25);
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.entry a {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.entry a span {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  background: white;
+  border-top: 3px solid black;
+  text-align: center;
+}
+
+.entry a:hover span {
   background: black;
   color: white;
 }
@@ -64,4 +95,10 @@ body::before {
   background-size: cover;
   background-position: center;
   mix-blend-mode: multiply;
+}
+
+@media (max-width: 700px) {
+  .entries {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
